@@ -1,4 +1,4 @@
-<a href="https://way2abhii.github.io/Portfolio-website-/">
+<a href="https://portfolio-six-sigma-4sjc3iq4da.vercel.app/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" width="100%" alt="Abhinav Varshney: ML Engineer, Agentic AI Developer, Full Stack Developer. Turning ideas into intelligent AI applications.">
@@ -6,7 +6,7 @@
 </a>
 
 <p align="center">
-  <a href="https://way2abhii.github.io/Portfolio-website-/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://portfolio-six-sigma-4sjc3iq4da.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/abhinav-varshney-b23370293/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPSd3aGl0ZScgc3Ryb2tlLXdpZHRoPScyJyBzdHJva2UtbGluZWNhcD0ncm91bmQnIHN0cm9rZS1saW5lam9pbj0ncm91bmQnPjxyZWN0IHg9JzMnIHk9JzcnIHdpZHRoPScxOCcgaGVpZ2h0PScxMycgcng9JzInLz48cGF0aCBkPSdNOSA3VjUuNUExLjUgMS41IDAgMCAxIDEwLjUgNGgzQTEuNSAxLjUgMCAwIDEgMTUgNS41VjdNMyAxMi41aDE4Jy8+PC9zdmc+" alt="LinkedIn"></a>
   <a href="mailto:abhinavvarshney3005@gmail.com"><img src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=way2abhii&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views">
